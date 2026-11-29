@@ -2,7 +2,7 @@
 
 Official server-side SDKs for accepting crypto payments with BluPay. Use BluPay’s hosted checkout or build a checkout on your own site with the REST API.
 
-[Developer portal](https://blupay.me/developers) · [API reference](https://blupay.me/docs) · [Integration guides](https://blupay.me/docs#integration-guides)
+[BluPay website](https://blupay.me/) · [Developer portal](https://blupay.me/developers) · [API reference](https://blupay.me/docs) · [Integration guides](https://blupay.me/docs#integration-guides)
 
 ## Choose an SDK
 
